@@ -476,6 +476,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > Art and literature services.
 
 - <img src="https://openlibrary.org/static/images/openlibrary-logo-tighter.svg" height="14"/> [MCP Open Library](https://github.com/8enSmith/mcp-open-library) - A Model Context Protocol (MCP) server for the Internet Archive's Open Library API that enables AI assistants to search for book and author information.
+- <img src="https://starveilai.com/favicon-32x32.png" height="14"/> [StarVeil Comic Studio](https://github.com/gdfsdjj145/starveil-comic-skill) - Remote Streamable HTTP MCP server (`https://starveilai.com/api/mcp`) for multi-page consistent comics, 0-credit photo character lock, drag-to-box speech-bubble editing, live companion canvas, and 6-language translation.
 
 <br />
 
